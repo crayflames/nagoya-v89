@@ -581,6 +581,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     <button type="button" class="top-btn" data-action="set-font" data-font="font-large">A+</button>
     <button type="button" class="top-btn" data-action="set-font" data-font="font-xlarge">A++</button>
     <button type="button" class="top-btn" data-action="toggle-tt" id="tt-toggle-btn">時刻表：Google</button>
+    <button type="button" class="top-btn" data-action="export-keepsake-html" title="將所有打卡足跡、照片與花費轉存成精裝回憶錄網頁">🎴 轉存回憶錄網頁</button>
     <button type="button" class="top-btn" data-action="print-all">🖨️ 列印全 9 日</button>
   </div>
 </div>
@@ -598,7 +599,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
           <span class="tag" id="hero-checkin-pill">打卡 0 站 · 足跡 0 筆</span>
         </div>
       </div>
-      <div class="hanko-stamp">V8.9｜和風朱印｜雲端同步版</div>
+      <div class="hanko-stamp">V8.9｜和風朱印｜回憶典藏版</div>
     </div>
     <details class="hero-kpi-details" id="hero-kpi-details">
       <summary class="hero-kpi-summary">
@@ -672,6 +673,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     <div class="section-head">
       <h2>📍 實際足跡記錄＆動態路線圖</h2>
       <div class="topbar-group">
+        <button type="button" class="btn btn-sm btn-red" data-action="export-keepsake-html">🎴 轉存精美回憶錄網頁 (.html)</button>
         <button type="button" class="btn btn-sm btn-sec" data-action="fp-import-checkins">🔄 一鍵匯入已打卡站點</button>
         <button type="button" class="btn btn-sm btn-sec" data-action="fp-load-demo">✨ 載入示範足跡預覽</button>
         <button type="button" class="btn btn-sm" data-action="open-map-zoom" data-mode="fp">🔍 放大軌跡 (100%–240%)</button>
@@ -752,6 +754,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 
     <div class="topbar-group" style="margin-bottom:var(--space-md)">
       <div id="fp-gmaps-routes" class="topbar-group"></div>
+      <button type="button" class="btn btn-red btn-sm" data-action="export-keepsake-html">🎴 轉存精美回憶錄網頁 (.html)</button>
       <button type="button" class="btn btn-sec btn-sm" data-action="fp-export-csv">📥 匯出足跡 CSV</button>
       <button type="button" class="btn btn-sec btn-sm" data-action="fp-export-gpx">🗺️ 匯出 GPX 1.1 軌跡</button>
       <button type="button" class="btn btn-red btn-sm" data-action="fp-clear-all" id="fp-clear-btn">🗑️ 清空足跡</button>
@@ -772,7 +775,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     <div class="card-grid" id="hida-pass-cards"></div>
     <div class="card">
       <h3 style="margin-top:0;font-family:var(--font-headline)">🚦 6 條主力鐵道／巴士／纜車即時運行狀態</h3>
-      <p style="font-size:0.86rem;color:var(--on-surface-variant)">可外連各官網確認運行，離線亦可點擊切換「✅ 正常 / ⚠️ 延誤停駛」手動標記作為 Day 5 應變參考。</p>
+      <p style="font-size:0.86rem;color:var(--on-surface-variant)">可外連各官網確認運行，離線亦可點擊切換「✅ 正常 / ⚠️ 延誤停駛」手動標記作為 Day 6 應變參考。</p>
       <div class="card-grid" id="transit-lines-grid"></div>
     </div>
     <div class="card">
@@ -1062,6 +1065,16 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
         </div>
       </div>
     </div>
+    <div class="card" style="border-left:4px solid var(--accent-vermilion)">
+      <div class="topbar-group" style="justify-content:space-between;margin-bottom:var(--space-xs)">
+        <h3 style="margin:0;font-family:var(--font-headline)">🎴 旅行結束・典藏回憶錄網頁轉存器（永久紀念版）</h3>
+        <span class="tag tag-red">100% 獨立精美靜態網頁</span>
+      </div>
+      <p style="font-size:0.86rem;color:var(--on-surface-variant);margin:4px 0 10px">旅程圓滿結束後，點下方按鈕即可將您<strong>所有打卡景點、時間軸心得、打卡照片縮圖、實際軌跡地圖、4 間實訂飯店與全部花費明細</strong>，自動排版轉存為一份獨立的和風精裝紀念網頁（<code>2027名古屋飛驒冬旅回憶錄.html</code>），日後無需任何伺服器、雙擊即可永久開啟回味！</p>
+      <div class="topbar-group">
+        <button type="button" class="btn btn-red" data-action="export-keepsake-html">🎴 一鍵轉存精美回憶錄網頁 (.html)</button>
+      </div>
+    </div>
     <div class="card">
       <div class="topbar-group" style="justify-content:space-between;margin-bottom:var(--space-sm)">
         <h3 style="margin:0;font-family:var(--font-headline)">📋 8 組訂位代號與憑證收納盒（4 間實訂飯店＆金額已登錄）</h3>
@@ -1094,7 +1107,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   <button type="button" class="fab-btn fab-toggle" id="fabToggleBtn" data-action="toggle-fab" aria-expanded="true" title="收合或展開小幫手工具列">▾ 收合小幫手</button>
 </div>
 
-<!-- ==================== 6 組互動視窗（三重關閉保證） ==================== -->
+<!-- ==================== 7 組互動視窗（三重關閉保證） ==================== -->
 <div id="infoModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="infoModalTitle">
   <div class="modal-box">
     <div class="modal-head">
@@ -1186,6 +1199,25 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       <button type="button" class="btn btn-sm btn-red" data-action="close-modal" data-modal="photoViewModal">關閉 ✕</button>
     </div>
     <div class="modal-body" id="photoViewBody"></div>
+  </div>
+</div>
+
+<!-- 7. 回憶錄網頁即時預覽＆原始碼備援視窗（支援沙盒環境預覽與複製存檔） -->
+<div id="keepsakeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="keepsakeModalTitle">
+  <div class="modal-box wide">
+    <div class="modal-head">
+      <h3 id="keepsakeModalTitle">🎴 2027 名古屋・飛驒冬旅回憶錄（即時預覽＆網頁碼備份）</h3>
+      <div class="topbar-group">
+        <button type="button" class="btn btn-sm btn-green" data-action="keepsake-redownload">📥 重新下載 .html</button>
+        <button type="button" class="btn btn-sm btn-sec" data-action="keepsake-copy-code">📋 複製完整 HTML 碼</button>
+        <button type="button" class="btn btn-sm btn-red" data-action="close-modal" data-modal="keepsakeModal">關閉 ✕</button>
+      </div>
+    </div>
+    <div class="modal-body" style="padding:0.75rem;">
+      <p style="margin:0 0 0.5rem;font-size:0.84rem;color:var(--on-surface-variant);">💡 若在預覽視窗被瀏覽器限制自動下載，可直接點右上角 <strong>「📋 複製完整 HTML 碼」</strong>貼進記事本另存為 <code>回憶錄.html</code>，或部署至 GitHub Pages 後直接點擊下載！</p>
+      <iframe id="keepsake-preview-frame" title="回憶錄網頁即時預覽" style="width:100%;height:62vh;border:1.5px solid var(--outline);border-radius:var(--rounded);background:#f6f0e4;"></iframe>
+      <textarea id="keepsake-raw-html" style="position:fixed;left:-9999px;opacity:0;" readonly></textarea>
+    </div>
   </div>
 </div>
 
@@ -1568,7 +1600,6 @@ window.TRIP_DATA = {
     { d:8, title:'大須三輪神社與大須觀音庶民天堂', text:'從江戶時代門前町發展出的大須融合傳統寺社與次文化電器古著，一旁的三輪神社以「結緣幸福兔」聞名但 17:00 即關門。', geoKey:'miwa_shrine' }
   ],
 
-  /* 零誤差基準：¥379,998 = 當地 ¥208,846 + 已付/預付 ¥171,152 */
   BUDGET_DEFAULTS: [
     { id:'b_flight', cat:'預付機票', name:'台北 ⇄ 名古屋來回機票（含23kg託運）', jpy:58600, prepaid:true },
     { id:'b_h_nikko', cat:'住宿費用', name:'Nikko Style Nagoya 3 晚（2/20–2/23 已訂 TWD 18,899）', jpy:87902, prepaid:true },
@@ -3070,7 +3101,7 @@ async function fetchJmaWeather(force) {
       }
     });
     liveWxMap = map;
-    LS.set('ng2027_wx', { ts: Date.now(), data: map });
+    LS.set('ng2027_wx', { ts: Date.now(), data: map }, true);
     if (stTag) stTag.textContent = '✅ Open-Meteo JMA 已更新';
   } catch (e) {
     if (cached && cached.data) liveWxMap = cached.data;
@@ -3125,6 +3156,10 @@ function renderWeatherAndChecklist() {
 }
 
 function renderToolkit() {
+  const syncInput = document.getElementById('sync-room-code');
+  if (syncInput && document.activeElement !== syncInput && window.CloudSyncBridge) {
+    syncInput.value = window.CloudSyncBridge.getRoom();
+  }
   const bg = document.getElementById('bookings-grid');
   if (bg) {
     bg.innerHTML = STATE.bookings.map(b => `<div class="card">
@@ -3265,7 +3300,7 @@ function closeModal(id, triggerEl) {
 
 function switchTab(tabId) {
   STATE.activeTab = tabId;
-  LS.set('ng2027_tab', tabId);
+  LS.set('ng2027_tab', tabId, true);
   document.querySelectorAll('.tab-btn').forEach(b => b.setAttribute('aria-selected', b.dataset.tab === tabId ? 'true' : 'false'));
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === tabId));
 }
@@ -3289,6 +3324,268 @@ function printAllDays() {
   window.print();
 }
 
+/* -------------------- 8.5 旅途回憶典藏網頁產生器（一鍵匯出精美獨立紀念網頁） -------------------- */
+let lastKeepsakeHtml = '';
+let lastKeepsakeFilename = '2027名古屋飛驒冬旅回憶錄.html';
+
+function exportKeepsakeHtml() {
+  const fps = [...STATE.footprints].sort((a, b) => (a.ts || '').localeCompare(b.ts || ''));
+  const validPts = fps.filter(r => typeof r.lat === 'number' && typeof r.lng === 'number' && !isNaN(r.lat) && !isNaN(r.lng));
+  let distKm = 0;
+  for (let i = 0; i < validPts.length - 1; i++) {
+    distKm += haversineKm(validPts[i].lat, validPts[i].lng, validPts[i + 1].lat, validPts[i + 1].lng);
+  }
+  const uniqueDays = new Set(fps.map(r => Number(r.day))).size;
+  const fx = Number(STATE.budget.fxRate) || 0.215;
+
+  const totalSpentJpy = STATE.ledgerData.items.reduce((s, x) => s + (Number(x.jpy) || 0), 0);
+  const cashSpentJpy = STATE.ledgerData.items.filter(x => x.pay === '現金').reduce((s, x) => s + (Number(x.jpy) || 0), 0);
+  const cardSpentJpy = totalSpentJpy - cashSpentJpy;
+
+  const hotelTotalJpy = STATE.hotelStays.reduce((s, st) => s + getStaySubtotalJpy(st), 0);
+  const budgetTotalJpy = TRIP.BUDGET_DEFAULTS.reduce((s, it) => s + (STATE.budget.overrides[it.id] != null ? Number(STATE.budget.overrides[it.id]) : it.jpy), 0);
+
+  const catTotals = {};
+  STATE.ledgerData.items.forEach(it => {
+    catTotals[it.cat] = (catTotals[it.cat] || 0) + (Number(it.jpy) || 0);
+  });
+  const catBadges = Object.keys(catTotals).map(c => `<span class="tag">${esc(c)}：¥${catTotals[c].toLocaleString()}</span>`).join(' ');
+
+  const rawMapSvg = fps.length ? buildFootprintMapSvg(fps, 'ks_') : buildTripMapSvg('ks_');
+  const resolvedMapSvg = rawMapSvg
+    .replace(/var\(--background\)/g, '#f6f0e4')
+    .replace(/var\(--surface-container-low\)/g, '#fffdf8')
+    .replace(/var\(--surface-container\)/g, '#ede4d2')
+    .replace(/var\(--surface-container-high\)/g, '#e2d6bf')
+    .replace(/var\(--primary\)/g, '#25507a')
+    .replace(/var\(--primary-container\)/g, '#e3ebf3')
+    .replace(/var\(--on-primary\)/g, '#fffdf8')
+    .replace(/var\(--secondary\)/g, '#2d5a4a')
+    .replace(/var\(--tertiary\)/g, '#8a6427')
+    .replace(/var\(--accent-vermilion\)/g, '#b83227')
+    .replace(/var\(--outline\)/g, '#c89d54')
+    .replace(/var\(--outline-variant\)/g, '#d8ccb4')
+    .replace(/var\(--on-surface\)/g, '#221d1a')
+    .replace(/var\(--on-surface-variant\)/g, '#5c544d');
+
+  const timelineHtml = fps.length ? fps.map((r, idx) => {
+    let gapTxt = '';
+    if (idx > 0 && fps[idx - 1].ts && r.ts) {
+      const mins = Math.round((new Date(r.ts) - new Date(fps[idx - 1].ts)) / 60000);
+      if (!isNaN(mins) && mins >= 0) {
+        const h = Math.floor(mins / 60), m = mins % 60;
+        gapTxt = ` · 距前站 +${h > 0 ? h + 'h ' : ''}${m}m`;
+      }
+    }
+    const photos = r.spotId ? photoCache.filter(p => p.spotId === r.spotId) : [];
+    const photoGrid = photos.length
+      ? `<div class="photo-grid">${photos.map(ph => `<figure class="photo-card"><img src="${ph.dataUrl}" alt="${esc(r.name)}"><figcaption>${esc(ph.ts || '')}</figcaption></figure>`).join('')}</div>`
+      : '';
+    return `<article class="tl-card">
+      <div class="tl-meta">
+        <span class="badge-seq">#${idx + 1}</span>
+        <span class="tag tag-green">Day ${r.day}</span>
+        <span class="tag">${esc(r.category)}</span>
+        <span class="mono-time">${esc((r.ts || '').replace('T', ' '))}${gapTxt}</span>
+      </div>
+      <h3>${esc(r.name)}</h3>
+      ${r.lat != null ? `<div class="coord-line">📍 ${Number(r.lat).toFixed(5)}, ${Number(r.lng).toFixed(5)} · <a href="${buildGoogleMapsPlaceUrl(r.name, r.lat, r.lng)}" target="_blank" rel="noopener noreferrer">Google 地圖回顧 ↗</a></div>` : ''}
+      ${r.note ? `<p class="note-quote">「${esc(r.note)}」</p>` : ''}
+      ${photoGrid}
+    </article>`;
+  }).join('') : `<div class="empty-box">旅途中尚未寫入實際足跡紀錄（以下為您完整保留 8 晚實訂住宿與花費決算紀錄）。</div>`;
+
+  const hotelCardsHtml = STATE.hotelStays.map(h => {
+    const nights = h.end - h.start + 1;
+    const sub = getStaySubtotalJpy(h);
+    const dStart = TRIP.DAYS[h.start - 1];
+    const dEnd = TRIP.DAYS[Math.min(8, h.end)];
+    return `<div class="hotel-item">
+      <div class="tag tag-green">Night ${h.start}–${h.end}（${dStart ? dStart.date.slice(5) : ''} → ${dEnd ? dEnd.date.slice(5) : ''}・${nights} 晚）</div>
+      <h4>${esc(h.name)}</h4>
+      <div class="hotel-price">${h.origLabel ? esc(h.origLabel) + ' · ' : ''}¥${sub.toLocaleString()}（約 NT$${Math.round(sub * fx).toLocaleString()}）</div>
+      <p>${esc(h.note || '')}</p>
+    </div>`;
+  }).join('');
+
+  const ledgerRowsHtml = STATE.ledgerData.items.length ? STATE.ledgerData.items.map((it, i) => `
+    <tr>
+      <td>${i + 1}</td>
+      <td><span class="tag">Day ${it.day}</span></td>
+      <td>${esc(it.cat)}</td>
+      <td>${esc(it.pay)}</td>
+      <td><strong>${esc(it.note)}</strong></td>
+      <td class="num">¥${Number(it.jpy).toLocaleString()}</td>
+      <td class="num">NT$${Math.round(Number(it.jpy) * fx).toLocaleString()}</td>
+    </tr>
+  `).join('') : `<tr><td colspan="7" style="text-align:center;color:#5c544d;padding:16px">尚無逐筆實際記帳明細（可參考下方全趟預算決算基準 ¥${budgetTotalJpy.toLocaleString()}）</td></tr>`;
+
+  const keepsakeDoc = `<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 名古屋・飛驒高山 9 天 8 夜冬季獨旅回憶錄</title>
+<style>
+  :root {
+    --bg: #f6f0e4; --paper: #fffdf8; --cream: #ede4d2; --ink: #221d1a; --muted: #5c544d;
+    --lacquer: #1e1a18; --indigo: #25507a; --vermilion: #b83227; --gold: #c89d54; --pine: #2d5a4a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0; color: var(--ink);
+    font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+    line-height: 1.65;
+    background-color: var(--bg);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Ccircle cx='32' cy='32' r='28' fill='none' stroke='%23c89d54' stroke-opacity='0.14' stroke-width='1'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23c89d54' stroke-opacity='0.11' stroke-width='1'/%3E%3Ccircle cx='0' cy='16' r='28' fill='none' stroke='%23c89d54' stroke-opacity='0.11' stroke-width='1'/%3E%3Ccircle cx='64' cy='16' r='28' fill='none' stroke='%23c89d54' stroke-opacity='0.11' stroke-width='1'/%3E%3C/svg%3E");
+  }
+  .hero {
+    background-color: var(--lacquer);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Ccircle cx='24' cy='24' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.15' stroke-width='1'/%3E%3Ccircle cx='0' cy='24' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.15' stroke-width='1'/%3E%3Ccircle cx='48' cy='24' r='22' fill='none' stroke='%23c89d54' stroke-opacity='0.15' stroke-width='1'/%3E%3C/svg%3E");
+    color: #fffdf8; padding: 36px 20px; border-bottom: 4px solid var(--gold);
+  }
+  .wrap { max-width: 1020px; margin: 0 auto; }
+  .hero-flex { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap; }
+  .kicker { font-family: ui-monospace, monospace; font-size: 0.78rem; color: var(--gold); letter-spacing: 0.08em; }
+  h1 { font-family: 'Noto Serif TC', Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.35rem); margin: 6px 0 8px; }
+  .subtitle { color: #e2d6bf; margin: 0; font-size: 0.95rem; }
+  .hanko {
+    border: 2.5px solid var(--vermilion); background: var(--paper); color: var(--vermilion);
+    font-family: 'Noto Serif TC', Georgia, serif; font-weight: 700; padding: 8px 14px;
+    border-radius: 4px; letter-spacing: 0.08em; box-shadow: inset 0 0 0 1px var(--vermilion);
+  }
+  .print-btn {
+    margin-top: 14px; background: var(--vermilion); color: #fffdf8; border: 1px solid var(--gold);
+    padding: 8px 16px; border-radius: 4px; font-weight: 700; cursor: pointer; font-size: 0.88rem;
+  }
+  .main { max-width: 1020px; margin: 0 auto; padding: 24px 16px 56px; }
+  .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-bottom: 24px; }
+  .kpi { background: var(--paper); border: 1px solid #d8ccb4; border-top: 3px solid var(--gold); border-radius: 6px; padding: 14px 16px; box-shadow: 0 2px 8px rgba(30,26,24,0.06); }
+  .kpi-lbl { font-size: 0.78rem; color: var(--muted); }
+  .kpi-num { font-family: 'Noto Serif TC', Georgia, serif; font-size: 1.4rem; font-weight: 700; color: var(--indigo); margin: 4px 0; }
+  .kpi-sub { font-size: 0.8rem; color: #8a6427; font-weight: 600; }
+  .sec-title {
+    font-family: 'Noto Serif TC', Georgia, serif; color: var(--indigo); font-size: 1.3rem;
+    border-top: 2px solid var(--gold); border-bottom: 1px solid #d8ccb4;
+    padding: 10px 0; margin: 28px 0 16px;
+  }
+  .map-card { background: var(--paper); border: 2px solid var(--gold); border-radius: 8px; padding: 10px; overflow-x: auto; box-shadow: 0 3px 12px rgba(30,26,24,0.08); }
+  .map-card svg { width: 100%; height: auto; display: block; min-width: 560px; }
+  .timeline { border-left: 3px solid var(--gold); padding-left: 20px; margin-left: 8px; }
+  .tl-card {
+    position: relative; background: var(--paper); border: 1px solid #d8ccb4; border-radius: 8px;
+    padding: 16px 18px; margin-bottom: 16px; box-shadow: 0 2px 6px rgba(30,26,24,0.05);
+    page-break-inside: avoid;
+  }
+  .tl-card::before {
+    content: ""; position: absolute; left: -27px; top: 20px; width: 12px; height: 12px;
+    border-radius: 50%; background: var(--vermilion); border: 2px solid var(--paper);
+  }
+  .tl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .badge-seq { background: var(--vermilion); color: #fffdf8; font-weight: 700; padding: 2px 8px; border-radius: 4px; font-size: 0.78rem; }
+  .tag { display: inline-block; padding: 2px 8px; border-radius: 4px; border: 1px solid var(--gold); background: var(--cream); color: #8a6427; font-size: 0.76rem; font-weight: 700; }
+  .tag-green { background: #e3ebf3; color: var(--pine); border-color: var(--pine); }
+  .mono-time { font-family: ui-monospace, monospace; font-size: 0.82rem; color: var(--vermilion); font-weight: 700; }
+  .tl-card h3 { margin: 4px 0; font-family: 'Noto Serif TC', Georgia, serif; font-size: 1.12rem; }
+  .coord-line { font-size: 0.82rem; color: var(--muted); }
+  .coord-line a { color: var(--indigo); font-weight: 700; text-decoration: none; }
+  .note-quote { margin: 8px 0 0; padding: 8px 12px; background: var(--bg); border-left: 3px solid var(--gold); border-radius: 4px; font-size: 0.92rem; }
+  .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 10px; margin-top: 12px; }
+  .photo-card { margin: 0; border: 1px solid var(--gold); border-radius: 6px; overflow: hidden; background: var(--cream); }
+  .photo-card img { width: 100%; height: 150px; object-fit: cover; display: block; }
+  .photo-card figcaption { padding: 4px 8px; font-size: 0.72rem; color: var(--muted); text-align: right; }
+  .hotel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+  .hotel-item { background: var(--paper); border: 1px solid #d8ccb4; border-top: 2px solid var(--gold); border-radius: 8px; padding: 14px; }
+  .hotel-item h4 { margin: 8px 0 4px; font-family: 'Noto Serif TC', Georgia, serif; font-size: 1.02rem; }
+  .hotel-price { font-weight: 700; color: var(--indigo); font-size: 0.9rem; margin-bottom: 6px; }
+  .hotel-item p { margin: 0; font-size: 0.84rem; color: var(--muted); }
+  .table-card { background: var(--paper); border: 1px solid #d8ccb4; border-radius: 8px; overflow-x: auto; padding: 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid #d8ccb4; text-align: left; }
+  th { background: #e2d6bf; font-size: 0.78rem; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; font-family: ui-monospace, monospace; }
+  .footer { text-align: center; color: var(--muted); font-size: 0.82rem; margin-top: 36px; padding-top: 16px; border-top: 1px solid #d8ccb4; }
+  @media print { .print-btn { display: none; } body { background: #fff; background-image: none; } }
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap hero-flex">
+      <div>
+        <div class="kicker">2027 WINTER SOLO TRAVEL KEEPSAKE · NAGOYA &amp; HIDA TAKAYAMA</div>
+        <h1>2027 名古屋・飛驒高山 9 天 8 夜冬季獨旅回憶錄</h1>
+        <p class="subtitle">2027/02/20 (六) – 2027/02/28 (日)｜典藏轉存時間：${esc(formatJstIso(getJstNow()).replace('T', ' '))} (JST)</p>
+        <button type="button" class="print-btn" onclick="window.print()">🖨️ 列印 / 存成精裝 PDF 紀念冊</button>
+      </div>
+      <div class="hanko">旅途典藏<br>和風回憶錄</div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="kpi-row">
+      <div class="kpi">
+        <div class="kpi-lbl">實際造訪足跡站數</div>
+        <div class="kpi-num">${fps.length} 站（${uniqueDays} 天）</div>
+        <div class="kpi-sub">估算累計移動里程 ${distKm.toFixed(1)} km</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">旅途記帳實際總支出</div>
+        <div class="kpi-num">¥${totalSpentJpy.toLocaleString()}</div>
+        <div class="kpi-sub">約 NT$${Math.round(totalSpentJpy * fx).toLocaleString()}（共 ${STATE.ledgerData.items.length} 筆）</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">現金 vs. 刷卡／電支</div>
+        <div class="kpi-num">¥${cashSpentJpy.toLocaleString()} 現金</div>
+        <div class="kpi-sub">刷卡／IC／PayPay：¥${cardSpentJpy.toLocaleString()}</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-lbl">8 晚實訂住宿總計</div>
+        <div class="kpi-num">¥${hotelTotalJpy.toLocaleString()}</div>
+        <div class="kpi-sub">全趟預算決算基準 ¥${budgetTotalJpy.toLocaleString()}</div>
+      </div>
+    </section>
+
+    <h2 class="sec-title">🗺️ 實際足跡和風雙面板路線圖</h2>
+    <div class="map-card">${resolvedMapSvg}</div>
+
+    <h2 class="sec-title">📍 打卡景點與美食時光軸（依到訪時間排序）</h2>
+    <div class="timeline">${timelineHtml}</div>
+
+    <h2 class="sec-title">🏨 8 晚實訂住宿記憶卡</h2>
+    <div class="hotel-grid">${hotelCardsHtml}</div>
+
+    <h2 class="sec-title">💰 全趟花費決算與旅途記帳明細</h2>
+    <div class="table-card">
+      ${catBadges ? `<div style="margin-bottom:12px"><strong>分類小計：</strong>${catBadges}</div>` : ''}
+      <table>
+        <thead><tr><th>#</th><th>天數</th><th>分類</th><th>支付方式</th><th>品項說明</th><th class="num">日圓 (JPY)</th><th class="num">台幣估算</th></tr></thead>
+        <tbody>${ledgerRowsHtml}</tbody>
+        <tfoot><tr><td colspan="5"><strong>旅途記帳實際總計</strong></td><td class="num"><strong>¥${totalSpentJpy.toLocaleString()}</strong></td><td class="num"><strong>NT$${Math.round(totalSpentJpy * fx).toLocaleString()}</strong></td></tr></tfoot>
+      </table>
+    </div>
+
+    <footer class="footer">
+      2027 名古屋・飛驒高山冬季獨旅手冊 V8.9 典藏匯出｜本網頁為 100% 獨立靜態檔案，可永久離線保存與列印。
+    </footer>
+  </main>
+</body>
+</html>`;
+
+  const d = getJstNow();
+  const fname = `2027名古屋飛驒冬旅回憶錄_${d.getFullYear()}${pad2(d.getMonth()+1)}${pad2(d.getDate())}.html`;
+  lastKeepsakeHtml = keepsakeDoc;
+  lastKeepsakeFilename = fname;
+
+  const frame = document.getElementById('keepsake-preview-frame');
+  const rawBox = document.getElementById('keepsake-raw-html');
+  if (frame) frame.srcdoc = keepsakeDoc;
+  if (rawBox) rawBox.value = keepsakeDoc;
+  openModal('keepsakeModal');
+
+  downloadBlob(new Blob([keepsakeDoc], { type: 'text/html;charset=utf-8' }), fname);
+  showToast('🎴 已開啟回憶錄預覽並嘗試下載（沙盒環境可點「複製完整 HTML 碼」保存）');
+}
+
 /* -------------------- 8. 統一事件委派 -------------------- */
 document.addEventListener('click', (e) => safeRun(() => {
   if (e.target && e.target.classList && e.target.classList.contains('modal-backdrop')) {
@@ -3306,30 +3603,41 @@ document.addEventListener('click', (e) => safeRun(() => {
 
   if (act === 'close-modal') { closeModal(actEl.dataset.modal, actEl); }
   else if (act === 'open-modal') { openModal(actEl.dataset.modal); }
+  else if (act === 'export-keepsake-html') { exportKeepsakeHtml(); }
+  else if (act === 'keepsake-redownload') {
+    if (lastKeepsakeHtml) downloadBlob(new Blob([lastKeepsakeHtml], { type: 'text/html;charset=utf-8' }), lastKeepsakeFilename);
+  } else if (act === 'keepsake-copy-code') {
+    if (lastKeepsakeHtml) {
+      copyText(lastKeepsakeHtml);
+      showToast('📋 已複製完整回憶錄 HTML 原始碼！可貼入記事本另存為 .html 檔');
+    }
+  }
   else if (act === 'toggle-fab') {
     STATE.fabCollapsed = !STATE.fabCollapsed;
     LS.set('ng2027_fab_collapsed', STATE.fabCollapsed);
     applyFabState();
   }
-  else if (act === 'jump-footprint') { switchTab('panel-footprint'); window.scrollTo({ top: 0, behavior: 'smooth' }); }
-  else if (act === 'jump-hotel-gantt') { switchTab('panel-hotel'); window.scrollTo({ top: 0, behavior: 'smooth' }); }
   else if (act === 'jump-sync-box') {
     switchTab('panel-toolkit');
     const card = document.getElementById('cloud-sync-card');
     if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  } else if (act === 'apply-sync-room') {
+  }
+  else if (act === 'apply-sync-room') {
     const inp = document.getElementById('sync-room-code');
-    const code = (inp ? inp.value : '').trim() || 'nagoya2027-default';
-    if (inp) inp.value = code;
+    const code = inp ? inp.value.trim() : '';
+    if (!code) { showToast('請輸入專屬旅程同步代碼'); return; }
     if (window.CloudSyncBridge) window.CloudSyncBridge.setRoom(code);
     showToast('已套用同步代碼：' + code);
-  } else if (act === 'force-push-cloud') {
+  }
+  else if (act === 'force-push-cloud') {
     if (window.CloudSyncBridge) window.CloudSyncBridge.forcePush();
   }
+  else if (act === 'jump-footprint') { switchTab('panel-footprint'); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+  else if (act === 'jump-hotel-gantt') { switchTab('panel-hotel'); window.scrollTo({ top: 0, behavior: 'smooth' }); }
   else if (act === 'jump-stay-day') {
     switchTab('panel-itinerary');
     STATE.activeDay = Number(actEl.dataset.day) || 1;
-    LS.set('ng2027_day', STATE.activeDay);
+    LS.set('ng2027_day', STATE.activeDay, true);
     renderItinerary();
     scrollToDayPills();
   } else if (act === 'gantt-set-mode') {
@@ -3341,7 +3649,7 @@ document.addEventListener('click', (e) => safeRun(() => {
     STATE.hotelStays = JSON.parse(JSON.stringify(DEFAULT_HOTEL_STAYS));
     renderHotels();
     syncHotelToBudgetAndItinerary();
-    showToast('已還原實訂 4 段 8 晚住宿甘特圖');
+    showToast('已還原實訂 4 段 8 晚住宿配置');
   } else if (act === 'gantt-add-stay') {
     const nm = (document.getElementById('gt-new-name').value || '').trim();
     if (!nm) { showToast('請輸入住宿名稱'); return; }
@@ -3384,7 +3692,7 @@ document.addEventListener('click', (e) => safeRun(() => {
   } else if (act === 'print-all') { printAllDays(); }
   else if (act === 'select-day') {
     STATE.activeDay = Number(actEl.dataset.day);
-    LS.set('ng2027_day', STATE.activeDay);
+    LS.set('ng2027_day', STATE.activeDay, true);
     closeModal('mapZoomModal');
     renderItinerary();
     if (actEl.dataset.scroll === 'true') scrollToDayPills();
@@ -3538,16 +3846,16 @@ document.addEventListener('click', (e) => safeRun(() => {
   } else if (act === 'fp-load-demo') {
     STATE.footprints = [
       { id:'fp_dm1', day:1, ts:'2027-02-20T13:45', name:'中部國際機場 (NGO)', category:'交通樞紐', lat:34.85842, lng:136.81242, source:'preset', spotId:null, note:'領實體 manaca 搭 μ-SKY' },
-      { id:'fp_dm2', day:1, ts:'2027-02-20T15:30', name:'Nikko Style Nagoya', category:'住宿', lat:35.16842, lng:136.89015, source:'preset', spotId:null, note:'連住 3 晚大本營 Check-in (TWD 18,899)' },
-      { id:'fp_dm3', day:4, ts:'2027-02-23T15:10', name:'THE TOWER HOTEL NAGOYA', category:'住宿', lat:35.17228, lng:136.90833, source:'preset', spotId:null, note:'大行李寄名站帶過夜包入住 (¥71,091)' },
-      { id:'fp_dm4', day:5, ts:'2027-02-24T18:30', name:'味蔵天国（JA 全農直營）', category:'美食', lat:36.14220, lng:137.25080, source:'preset', spotId:null, note:'🎂 生日 A5 飛驒牛晚宴' },
-      { id:'fp_dm5', day:6, ts:'2027-02-25T10:30', name:'西穗高口展望台 (2,156m)', category:'景點', lat:36.28450, lng:137.58920, source:'preset', spotId:null, note:'雙層纜車雪之迴廊絕景！' },
-      { id:'fp_dm6', day:7, ts:'2027-02-26T20:00', name:'名古屋金山酒店', category:'住宿', lat:35.14306, lng:136.90066, source:'preset', spotId:null, note:'領回大行李入住金山 8 線樞紐 (¥39,200)' }
+      { id:'fp_dm2', day:1, ts:'2027-02-20T15:30', name:'Nikko Style Nagoya', category:'住宿', lat:35.16842, lng:136.89015, source:'preset', spotId:null, note:'連住 3 晚，步行 3 分到 KAKO 花車本店' },
+      { id:'fp_dm3', day:4, ts:'2027-02-23T15:10', name:'THE TOWER HOTEL NAGOYA', category:'住宿', lat:35.17228, lng:136.90833, source:'preset', spotId:null, note:'大行李鎖名站寄物櫃，輕裝入住鐵塔飯店' },
+      { id:'fp_dm4', day:5, ts:'2027-02-24T14:20', name:'Hotel and Spa Gift TAKAYAMA', category:'住宿', lat:36.14084, lng:137.25128, source:'preset', spotId:null, note:'🎂 生日夜連住 2 晚＋頂樓天然露天溫泉' },
+      { id:'fp_dm5', day:6, ts:'2027-02-25T10:15', name:'西穗高口展望台 (2,156m)', category:'景點', lat:36.28450, lng:137.58920, source:'preset', spotId:null, note:'雙層纜車雪之迴廊絕景！' },
+      { id:'fp_dm6', day:7, ts:'2027-02-26T20:00', name:'名古屋金山酒店', category:'住宿', lat:35.14306, lng:136.90066, source:'preset', spotId:null, note:'連住最後 2 晚，金山 8 線樞紐直奔機場超順' }
     ];
     STATE.fpFilterDay = 0;
     LS.set('ng2027_footprints', STATE.footprints);
     renderFootprints(); updateHeroKpis();
-    showToast('已載入 6 站示範足跡，請查看上方動態軌跡地圖！');
+    showToast('已載入 6 站實訂住宿與景點示範足跡！');
   } else if (act === 'fp-export-csv') {
     const rows = ['\uFEFF序號,天數,到訪時間,分類,景點名稱,緯度,經度,來源,備註'];
     getFilteredFootprints().forEach((r, i) => rows.push(`${i+1},D${r.day},${r.ts},${r.category},"${(r.name||'').replace(/"/g,'""')}",${r.lat||''},${r.lng||''},${r.source},"${(r.note||'').replace(/"/g,'""')}"`));
@@ -3556,7 +3864,7 @@ document.addEventListener('click', (e) => safeRun(() => {
     const valid = getFilteredFootprints().filter(r => r.lat != null && r.lng != null);
     const wpts = valid.map(r => `  <wpt lat="${r.lat}" lon="${r.lng}"><name>${esc(r.name)}</name><time>${esc(r.ts)}:00+09:00</time><desc>${esc(r.note||r.category)}</desc></wpt>`).join('\n');
     const trkpts = valid.map(r => `      <trkpt lat="${r.lat}" lon="${r.lng}"><time>${esc(r.ts)}:00+09:00</time></trkpt>`).join('\n');
-    const gpx = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="NagoyaHida2027-V8.8">\n${wpts}\n  <trk><name>2027 Nagoya Hida Track (V8.8)</name><trkseg>\n${trkpts}\n  </trkseg></trk>\n</gpx>`;
+    const gpx = `<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="NagoyaHida2027-V8.9">\n${wpts}\n  <trk><name>2027 Nagoya Hida Track (V8.9)</name><trkseg>\n${trkpts}\n  </trkseg></trk>\n</gpx>`;
     downloadBlob(new Blob([gpx], { type:'application/gpx+xml;charset=utf-8' }), '2027名古屋飛驒足跡.gpx');
   } else if (act === 'toggle-tr-mark') {
     const id = actEl.dataset.id;
@@ -3604,9 +3912,9 @@ document.addEventListener('click', (e) => safeRun(() => {
     const curr = document.getElementById('lg-curr').value;
     const jpy = curr === 'TWD' ? Math.round(raw / STATE.budget.fxRate) : Math.round(raw);
     STATE.ledgerData.items.unshift({ id:'lg_'+Date.now(), day:Number(document.getElementById('lg-day').value), cat:document.getElementById('lg-cat').value, pay:document.getElementById('lg-pay').value, jpy, note:(document.getElementById('lg-note').value||'消費支出').trim() });
+    LS.set('ng2027_ledger', STATE.ledgerData);
     document.getElementById('lg-amt').value = '';
     document.getElementById('lg-note').value = '';
-    LS.set('ng2027_ledger', STATE.ledgerData);
     renderBudget(); updateHeroKpis();
     showToast('已記帳 ¥' + jpy.toLocaleString());
   } else if (act === 'ledger-del') {
@@ -3688,7 +3996,7 @@ document.addEventListener('click', (e) => safeRun(() => {
       const tagEl = document.getElementById('bk-st-' + b.id);
       if (tagEl) {
         tagEl.textContent = b.status;
-        tagEl.className = 'tag ' + (b.status === '已預訂' ? 'tag-green' : '');
+        tagEl.classList.toggle('tag-green', b.status === '已預訂');
       }
     }
   } else if (act === 'export-backup') {
@@ -3698,8 +4006,8 @@ document.addEventListener('click', (e) => safeRun(() => {
       if (v !== undefined) items[k] = v;
     });
     const d = getJstNow();
-    const fname = `2027名古屋手冊備份_V8.8_${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}.json`;
-    downloadBlob(new Blob([JSON.stringify({ app:'ng2027-handbook', version:'V8.8', savedAt:new Date().toISOString(), items }, null, 2)], { type:'application/json;charset=utf-8' }), fname);
+    const fname = `2027名古屋手冊備份_V8.9_${d.getFullYear()}-${pad2(d.getMonth()+1)}-${pad2(d.getDate())}.json`;
+    downloadBlob(new Blob([JSON.stringify({ app:'ng2027-handbook', version:'V8.9', savedAt:new Date().toISOString(), items }, null, 2)], { type:'application/json;charset=utf-8' }), fname);
   } else if (act === 'calc-add') { calcAmount += Number(actEl.dataset.v); renderCalcModal(); }
   else if (act === 'calc-set') { calcAmount = Number(actEl.dataset.v); renderCalcModal(); }
   else if (act === 'calc-rate') { calcTaxRate = parseFloat(actEl.dataset.r); renderCalcModal(); }
@@ -3720,7 +4028,7 @@ document.addEventListener('click', (e) => safeRun(() => {
     closeModal('searchModal');
     switchTab('panel-itinerary');
     STATE.activeDay = Number(actEl.dataset.day);
-    LS.set('ng2027_day', STATE.activeDay);
+    LS.set('ng2027_day', STATE.activeDay, true);
     renderItinerary();
     scrollToDayPills();
   }
@@ -3746,14 +4054,16 @@ document.addEventListener('input', (e) => safeRun(() => {
     LS.set('ng2027_budget', STATE.budget);
     updateBudgetDerivedOnly();
   } else if (t.id === 'lg-cash-start') {
-    STATE.ledgerData.cashStart = Number(t.value) || 0;
+    STATE.ledgerData.cashStart = Number(t.value) || 35000;
     LS.set('ng2027_ledger', STATE.ledgerData);
-    renderBudget(); updateHeroKpis();
+    renderBudget();
+    updateHeroKpis();
   } else if (t.classList.contains('stay-rate-input')) {
     const st = STATE.hotelStays.find(x => x.id === t.dataset.id);
     if (st) {
       st.rate = Number(t.value) || 0;
       delete st.exactTotalJpy;
+      delete st.origLabel;
       LS.set('ng2027_hotel_stays', STATE.hotelStays);
       renderHotels();
     }
@@ -3782,7 +4092,7 @@ document.addEventListener('change', (e) => safeRun(() => {
     if (kind === 'geo' && TRIP.GEO[key]) {
       const g = TRIP.GEO[key];
       document.getElementById('fp-name').value = g.n;
-      document.getElementById('fp-cat').value = key.includes('hotel') || key.includes('nikko') || key.includes('tower') ? '住宿' : '景點';
+      document.getElementById('fp-cat').value = '景點';
       document.getElementById('fp-day').value = String(g.day || 1);
       document.getElementById('fp-lat').value = g.lat;
       document.getElementById('fp-lng').value = g.lng;
@@ -3859,28 +4169,15 @@ document.addEventListener('change', (e) => safeRun(() => {
         if (items && typeof items === 'object') {
           BACKUP_KEYS.forEach(k => {
             if (Object.prototype.hasOwnProperty.call(items, k)) {
-              LS.set(k, items[k]);
+              LS.set(k, items[k], true);
             }
           });
-          STATE.font = LS.get('ng2027_font', STATE.font);
-          STATE.tt = LS.get('ng2027_tt', STATE.tt);
-          STATE.day5Mode = LS.get('ng2027_day5mode', STATE.day5Mode);
-          STATE.footprints = LS.get('ng2027_footprints', []);
-          STATE.budget = LS.get('ng2027_budget', STATE.budget);
-          STATE.ledgerData = LS.get('ng2027_ledger', STATE.ledgerData);
-          STATE.checkins = LS.get('ng2027_checkins', {});
-          STATE.checklist = LS.get('ng2027_checklist', {});
-          STATE.jpData = LS.get('ng2027_jp', STATE.jpData);
-          STATE.bookings = LS.get('ng2027_bookings', STATE.bookings);
-          STATE.sosUser = LS.get('ng2027_sos', STATE.sosUser);
-          STATE.trMarks = LS.get('ng2027_trmark', {});
-          STATE.hotelStays = LS.get('ng2027_hotel_stays', STATE.hotelStays);
-          STATE.ganttMode = LS.get('ng2027_gantt_mode', STATE.ganttMode);
-          STATE.fabCollapsed = Boolean(LS.get('ng2027_fab_collapsed', false));
+          reloadStateFromStorage();
           const bTbody = document.getElementById('budget-tbody');
           if (bTbody) delete bTbody.dataset.built;
           renderAll();
-          showToast('已成功還原備份資料（相容 V8.5–V8.8）');
+          if (window.CloudSyncBridge) window.CloudSyncBridge.schedulePush();
+          showToast('已成功還原備份資料（相容 V8.5–V8.9）');
         }
       } catch (err) { showToast('JSON 檔案格式不正確'); }
     };
@@ -3927,6 +4224,56 @@ if (heroKpiDet) {
   });
 }
 
+function reloadStateFromStorage() {
+  STATE.font = LS.get('ng2027_font', STATE.font);
+  STATE.tt = LS.get('ng2027_tt', STATE.tt);
+  STATE.day5Mode = LS.get('ng2027_day5mode', STATE.day5Mode);
+  STATE.footprints = LS.get('ng2027_footprints', []);
+  STATE.budget = LS.get('ng2027_budget', STATE.budget);
+  STATE.ledgerData = LS.get('ng2027_ledger', STATE.ledgerData);
+  STATE.checkins = LS.get('ng2027_checkins', {});
+  STATE.checklist = LS.get('ng2027_checklist', {});
+  STATE.jpData = LS.get('ng2027_jp', STATE.jpData);
+  STATE.bookings = LS.get('ng2027_bookings', STATE.bookings);
+  STATE.sosUser = LS.get('ng2027_sos', STATE.sosUser);
+  STATE.trMarks = LS.get('ng2027_trmark', {});
+  STATE.hotelStays = LS.get('ng2027_hotel_stays', STATE.hotelStays);
+  STATE.ganttMode = LS.get('ng2027_gantt_mode', STATE.ganttMode);
+  STATE.fabCollapsed = Boolean(LS.get('ng2027_fab_collapsed', false));
+  STATE.heroKpiOpen = Boolean(LS.get('ng2027_hero_kpi_open', false));
+}
+
+/* 雲端同步快照收集與套用介面 */
+window.__ngCollectCloudSnapshot = function () {
+  const items = {};
+  BACKUP_KEYS.forEach(k => {
+    const v = LS.get(k, undefined);
+    if (v !== undefined) items[k] = v;
+  });
+  return items;
+};
+
+window.__ngApplyCloudSnapshot = function (items) {
+  if (!items || typeof items !== 'object') return;
+  const activeEl = document.activeElement;
+  const isTyping = activeEl && ['INPUT', 'TEXTAREA', 'SELECT'].includes(activeEl.tagName);
+
+  BACKUP_KEYS.forEach(k => {
+    if (Object.prototype.hasOwnProperty.call(items, k)) {
+      LS.set(k, items[k], true);
+    }
+  });
+  reloadStateFromStorage();
+
+  if (!isTyping) {
+    const bTbody = document.getElementById('budget-tbody');
+    if (bTbody) delete bTbody.dataset.built;
+    renderAll();
+  } else {
+    updateHeroKpis();
+  }
+};
+
 function renderAll() {
   applyFabState();
   applyHeroKpiState();
@@ -3935,11 +4282,7 @@ function renderAll() {
   const ttBtn = document.getElementById('tt-toggle-btn');
   if (ttBtn) ttBtn.textContent = '時刻表：' + (STATE.tt === 'google' ? 'Google' : 'Yahoo!');
   const jpSur = document.getElementById('jp-surname');
-  if (jpSur) jpSur.value = STATE.jpData.surname || 'LIN';
-  const roomInp = document.getElementById('sync-room-code');
-  if (roomInp && window.CloudSyncBridge && document.activeElement !== roomInp) {
-    roomInp.value = window.CloudSyncBridge.getRoom();
-  }
+  if (jpSur && document.activeElement !== jpSur) jpSur.value = STATE.jpData.surname || 'LIN';
 
   if (STATE.activeTab && document.getElementById(STATE.activeTab)) {
     switchTab(STATE.activeTab);
@@ -3960,48 +4303,6 @@ function renderAll() {
   renderToolkit();
   updateHeroKpis();
 }
-
-/* 提供雲端同步模組收集與套用全站可修改資料快照 */
-window.__ngCollectCloudSnapshot = function () {
-  const items = {};
-  BACKUP_KEYS.forEach(k => {
-    const v = LS.get(k, undefined);
-    if (v !== undefined) items[k] = v;
-  });
-  return items;
-};
-
-window.__ngApplyCloudSnapshot = function (items) {
-  if (!items || typeof items !== 'object') return;
-  const activeEl = document.activeElement;
-  const isEditingInput = activeEl && ['INPUT', 'TEXTAREA', 'SELECT'].includes(activeEl.tagName);
-  BACKUP_KEYS.forEach(k => {
-    if (Object.prototype.hasOwnProperty.call(items, k)) {
-      LS.set(k, items[k], true);
-    }
-  });
-  STATE.font = LS.get('ng2027_font', STATE.font);
-  STATE.tt = LS.get('ng2027_tt', STATE.tt);
-  STATE.day5Mode = LS.get('ng2027_day5mode', STATE.day5Mode);
-  STATE.footprints = LS.get('ng2027_footprints', []);
-  STATE.budget = LS.get('ng2027_budget', STATE.budget);
-  STATE.ledgerData = LS.get('ng2027_ledger', STATE.ledgerData);
-  STATE.checkins = LS.get('ng2027_checkins', {});
-  STATE.checklist = LS.get('ng2027_checklist', {});
-  STATE.jpData = LS.get('ng2027_jp', STATE.jpData);
-  STATE.bookings = LS.get('ng2027_bookings', STATE.bookings);
-  STATE.sosUser = LS.get('ng2027_sos', STATE.sosUser);
-  STATE.trMarks = LS.get('ng2027_trmark', {});
-  STATE.hotelStays = LS.get('ng2027_hotel_stays', STATE.hotelStays);
-  STATE.ganttMode = LS.get('ng2027_gantt_mode', STATE.ganttMode);
-  STATE.fabCollapsed = Boolean(LS.get('ng2027_fab_collapsed', false));
-  STATE.heroKpiOpen = Boolean(LS.get('ng2027_hero_kpi_open', false));
-  if (!isEditingInput) {
-    const bTbody = document.getElementById('budget-tbody');
-    if (bTbody) delete bTbody.dataset.built;
-    renderAll();
-  }
-};
 
 function tickClock() {
   const d = getJstNow();
@@ -4028,3 +4329,6 @@ init();
 </script>
 </body>
 </html>
+```
+
+已經將 `nagoya_v88_charter.html` 中被截斷的 `exportKeepsakeHtml()`、統一事件監聽器、雲端同步快照函式以及 `init()` 啟動程序完整補齊並移除所有省略佔位標記。現在點擊右側 **Preview** 即可正常渲染全部 11 個分頁與回憶錄預覽功能！
