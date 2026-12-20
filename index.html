@@ -573,7 +573,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
 <div id="site-topbar" class="site-topbar">
   <div class="topbar-group">
     <span class="jst-clock" id="jst-clock-el">JST --:--:--</span>
-    <span class="tag">2027/02/20–02/28 冬季獨旅</span>
+    <span class="tag">2027/02/20–02/28 星宇商務艙 JX838 / JX839</span>
     <button type="button" class="top-btn" id="cloud-sync-pill" data-action="jump-sync-box" title="點擊設定跨裝置同步代碼">☁️ 同步中…</button>
   </div>
   <div class="topbar-group">
@@ -591,26 +591,26 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   <div class="hero-inner">
     <div class="hero-top">
       <div>
-        <div class="hero-kicker">2027 NAGOYA &amp; HIDA TAKAYAMA SOLO HANDBOOK · NGO 單點進出</div>
+        <div class="hero-kicker">2027 NAGOYA &amp; HIDA TAKAYAMA SOLO HANDBOOK · STARLUX BUSINESS CLASS JX838 / JX839 (TPE T1 ⇄ NGO T1)</div>
         <h1>2027 名古屋・飛驒高山 9 天 8 夜冬季獨旅手冊</h1>
-        <p class="hero-lede">JR 東海飛驒 3 日套票遠征新穗高 2,156m 雪峰、Nikko Style Nagoya 3 晚 (TWD 18,899) → 鐵塔飯店 1 晚 (¥71,091) → 高山溫泉連住 2 晚慶生 (¥19,685) → 名古屋金山酒店 2 晚 (¥39,200)，以及中部機場（NGO）回國採購全攻略。</p>
+        <p class="hero-lede">星宇航空商務艙來回（去程 JX838 2/20 14:55→18:30・回程 JX839 2/28 19:40→22:15｜已付 TWD 44,247）、JR 東海飛驒 3 日套票遠征新穗高 2,156m 雪峰、Nikko Style Nagoya 3 晚 (TWD 18,899) → 鐵塔飯店 1 晚 (¥71,091) → 高山溫泉 2 晚慶生 (¥19,685) → 名古屋金山酒店 2 晚 (¥39,200)。</p>
         <div class="hero-badges">
           <span class="countdown-badge" id="hero-countdown">計算倒數中…</span>
           <span class="tag" id="hero-checkin-pill">打卡 0 站 · 足跡 0 筆</span>
         </div>
       </div>
-      <div class="hanko-stamp">V8.9｜和風朱印｜回憶典藏版</div>
+      <div class="hanko-stamp">V8.9｜和風朱印｜星宇商務艙版</div>
     </div>
     <details class="hero-kpi-details" id="hero-kpi-details">
       <summary class="hero-kpi-summary">
-        <span>📊 旅程總覽儀表板（預算・雪峰・清單・現金）</span>
+        <span>📊 旅程總覽儀表板（星宇 JX838/JX839・預算・住宿・現金）</span>
         <span class="hero-kpi-caret">▾</span>
       </summary>
       <div class="kpi-grid">
         <div class="kpi-card">
-          <div class="kpi-label">最高雪峰海拔</div>
-          <div class="kpi-val">2,156 m</div>
-          <div class="kpi-sub">新穗高西穗高口展望台＆雪之迴廊</div>
+          <div class="kpi-label">星宇航空商務艙（已付款）</div>
+          <div class="kpi-val">TWD 44,247</div>
+          <div class="kpi-sub">JX838 2/20 14:55→18:30 · JX839 2/28 19:40→22:15</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">實訂 4 段住宿總計</div>
@@ -618,9 +618,9 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
           <div class="kpi-sub">Nikko TWD 18,899・鐵塔 ¥71,091・高山 ¥19,685・金山 ¥39,200</div>
         </div>
         <div class="kpi-card">
-          <div class="kpi-label">總預算（零誤差基準）</div>
-          <div class="kpi-val" id="kpi-budget-twd">NT$81,700</div>
-          <div class="kpi-sub" id="kpi-budget-jpy">¥379,998（誤差 ¥0）</div>
+          <div class="kpi-label">全包總預算（零誤差基準）</div>
+          <div class="kpi-val" id="kpi-budget-twd">NT$113,348</div>
+          <div class="kpi-sub" id="kpi-budget-jpy">¥527,198（誤差 ¥0）</div>
         </div>
         <div class="kpi-card">
           <div class="kpi-label">行前清單＆實際足跡</div>
@@ -741,7 +741,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       </div>
       <div class="field" style="margin-top:var(--space-sm)">
         <label for="fp-note">現場短評或停留心得（選填）</label>
-        <input type="text" id="fp-note" placeholder="例：Nikko Style 設計超美、雪景絕美、免排隊進場">
+        <input type="text" id="fp-note" placeholder="例：星宇 JX838 商務艙超舒適、Nikko Style 設計超美">
       </div>
       <div class="topbar-group" style="margin-top:var(--space-sm)">
         <button type="button" class="btn btn-sec btn-sm" data-action="fp-set-now">⏱️ 設為現在 (JST)</button>
@@ -766,10 +766,28 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   <!-- ==================== 分頁 3：飛驒套票＆運行 ==================== -->
   <section id="panel-transport" class="tab-panel">
     <div class="section-head">
-      <h2>🚆 JR 東海飛驒套票＆ 6 大交通線運行看板</h2>
+      <h2>🚆 星宇商務艙航班 (JX838 / JX839)、JR 東海飛驒套票＆ 6 大交通線運行看板</h2>
       <div class="topbar-group">
-        <span class="tag">合計分段基準 ¥21,380</span>
+        <span class="tag">當地票券基準 ¥21,380</span>
         <a class="btn btn-sm btn-sec" href="https://www.centrair.jp/tzh/flight/" target="_blank" rel="noopener noreferrer">✈️ NGO 機場航班查詢 ↗</a>
+      </div>
+    </div>
+    <div class="card" style="border-left:4px solid var(--primary)">
+      <div class="topbar-group" style="justify-content:space-between;margin-bottom:6px">
+        <h3 style="margin:0;font-family:var(--font-headline)">✈️ 星宇航空 STARLUX Airlines 商務艙確認航班（JX838 / JX839｜已付款 TWD 44,247）</h3>
+        <span class="tag tag-green">TPE T1 ⇄ NGO T1・已付款</span>
+      </div>
+      <div class="card-grid" style="margin-top:8px">
+        <div style="padding:10px;background:var(--background);border:var(--hairline);border-radius:var(--rounded)">
+          <strong>🛫 去程：2027/02/20 (六)｜航班 JX838</strong>
+          <div style="font-size:1.05rem;font-weight:700;color:var(--primary);margin:4px 0">TPE 桃園 T1 14:55 → NGO 名古屋 T1 18:30</div>
+          <div style="font-size:0.84rem;color:var(--on-surface-variant)">星宇航空商務艙｜享優先下機與優先行李，預計 19:00 搭名鐵 μ-SKY 進市區（約 19:35 抵名站）。</div>
+        </div>
+        <div style="padding:10px;background:var(--background);border:var(--hairline);border-radius:var(--rounded)">
+          <strong>🛬 回程：2027/02/28 (日)｜航班 JX839</strong>
+          <div style="font-size:1.05rem;font-weight:700;color:var(--primary);margin:4px 0">NGO 名古屋 T1 19:40 → TPE 桃園 T1 22:15</div>
+          <div style="font-size:0.84rem;color:var(--on-surface-variant)">星宇航空商務艙｜晚班機時間超充裕！建議 16:45 辦託運前海關退稅與商務艙報到，17:30 進貴賓室與免稅店採買。</div>
+        </div>
       </div>
     </div>
     <div class="card-grid" id="hida-pass-cards"></div>
@@ -857,8 +875,8 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
       <span class="tag" id="food-eaten-count">已吃過 0 / 27 間</span>
     </div>
     <div class="card">
-      <h3 style="margin-top:0;font-family:var(--font-headline)">✈️ 回國當天｜中部國際機場（NGO）美食與經典伴手禮指南</h3>
-      <p style="font-size:0.88rem;color:var(--on-surface-variant)">最後一天從 <strong>名古屋金山酒店</strong> 退房後，直接於金山站搭名鐵常滑線／μ-SKY（最快 24 分鐘直達機場！），依序享受「T1 4F 藍天城名古屋老店料理＆蝦仙貝之里 → 託運前辦理 2026/11 新制退稅海關確認 → T2 Flight of Dreams 看波音 787 原型機」。</p>
+      <h3 style="margin-top:0;font-family:var(--font-headline)">✈️ 回國當天（2/28 星宇 JX839 19:40 起飛）｜中部國際機場（NGO）美食與經典伴手禮指南</h3>
+      <p style="font-size:0.88rem;color:var(--on-surface-variant)">最後一天從 <strong>名古屋金山酒店</strong> 退房後，直接於金山站搭名鐵常滑線／μ-SKY（最快 24 分鐘直達機場！），依序享受「T1 4F 藍天城名古屋老店料理＆蝦仙貝之里 → T2 Flight of Dreams 看波音 787 原型機 → 16:45 託運前辦理 2026/11 新制退稅海關確認＆星宇商務艙報到 → 出境管制區貴賓室與免稅店採買」。</p>
       <div class="card-grid" id="ngo-shopping-grid"></div>
     </div>
     <div class="card">
@@ -895,7 +913,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   <!-- ==================== 分頁 7：預算對帳＆記帳 ==================== -->
   <section id="panel-budget" class="tab-panel">
     <div class="section-head">
-      <h2>💰 預算零誤差對帳（¥379,998）＆旅途即時記帳本</h2>
+      <h2>💰 預算零誤差對帳（¥527,198）＆旅途即時記帳本</h2>
     </div>
     <div class="pill-row">
       <button type="button" class="pill active" data-action="switch-budget-sub" data-sub="calc">【A】預算試算＆零誤差對帳</button>
@@ -924,7 +942,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
           <table>
             <thead><tr><th>類別</th><th>預算細項</th><th>類型</th><th class="num">日圓 (可編輯)</th><th class="num">台幣估算</th></tr></thead>
             <tbody id="budget-tbody"></tbody>
-            <tfoot><tr><td colspan="3"><strong>總計（基準 ¥379,998 = 當地 ¥208,846 + 已付/預付 ¥171,152）</strong></td><td class="num"><strong id="bd-total-jpy"></strong></td><td class="num"><strong id="bd-total-twd"></strong></td></tr></tfoot>
+            <tfoot><tr><td colspan="3"><strong>總計（基準 ¥527,198 = 當地 ¥208,846 + 已付/預付 ¥318,352）</strong></td><td class="num"><strong id="bd-total-jpy"></strong></td><td class="num"><strong id="bd-total-twd"></strong></td></tr></tfoot>
           </table>
         </div>
       </div>
@@ -1077,7 +1095,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     </div>
     <div class="card">
       <div class="topbar-group" style="justify-content:space-between;margin-bottom:var(--space-sm)">
-        <h3 style="margin:0;font-family:var(--font-headline)">📋 8 組訂位代號與憑證收納盒（4 間實訂飯店＆金額已登錄）</h3>
+        <h3 style="margin:0;font-family:var(--font-headline)">📋 8 組訂位代號與憑證收納盒（星宇 JX838/JX839＆ 4 間實訂飯店已登錄）</h3>
         <div class="topbar-group">
           <button type="button" class="btn btn-sm" data-action="bk-add">+ 新增訂位卡</button>
           <button type="button" class="btn btn-sm btn-sec" data-action="export-backup">💾 匯出整站 JSON 備份</button>
@@ -1174,7 +1192,7 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
     <div class="modal-body">
       <div class="field">
         <label for="global-search-input">輸入關鍵字（行程、實際足跡、27 美食、機場伴手禮、故事、日文、退稅）</label>
-        <input type="search" id="global-search-input" placeholder="試試：Nikko、金山酒店、新穗高、味藏天国、蝦仙貝…">
+        <input type="search" id="global-search-input" placeholder="試試：JX838、JX839、Nikko、金山酒店、新穗高、味藏天国…">
       </div>
       <div class="pill-row" style="margin-top:var(--space-sm)" id="search-hot-tags"></div>
       <div id="search-results-box"></div>
@@ -1202,7 +1220,6 @@ details.wafu-acc summary { font-weight: 700; cursor: pointer; min-height: 36px; 
   </div>
 </div>
 
-<!-- 7. 回憶錄網頁即時預覽＆原始碼備援視窗（支援沙盒環境預覽與複製存檔） -->
 <div id="keepsakeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="keepsakeModalTitle">
   <div class="modal-box wide">
     <div class="modal-head">
@@ -1370,7 +1387,7 @@ import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/f
 <script id="app-data">
 window.TRIP_DATA = {
   GEO: {
-    ngo: { n:'中部國際機場 (NGO)', lat:34.85842, lng:136.81242, area:'常滑', day:1 },
+    ngo: { n:'中部國際機場 T1 (NGO)', lat:34.85842, lng:136.81242, area:'常滑', day:1 },
     tokoname: { n:'常滑陶瓷散步道 (招財貓)', lat:34.88950, lng:136.84210, area:'常滑', day:9 },
     fod: { n:'FLIGHT OF DREAMS (B787)', lat:34.85680, lng:136.81650, area:'常滑', day:9 },
     meitetsu_nagoya: { n:'名鐵／JR 名古屋站', lat:35.17092, lng:136.88154, area:'名古屋', day:1 },
@@ -1410,12 +1427,12 @@ window.TRIP_DATA = {
 
   DAYS: [
     {
-      day:1, date:'2027-02-20', wd:'六', title:'抵達 NGO → 入住 Nikko Style Nagoya（3晚・TWD 18,899）・飛驒套票劃位',
+      day:1, date:'2027-02-20', wd:'六', title:'星宇 JX838 商務艙 18:30 抵 NGO T1 → 入住 Nikko Style Nagoya（3晚）・飛驒套票劃位',
       stations:['中部國際機場站','名鐵名古屋站','國際中心站'],
       events:[
-        { spotId:'d1_ngo', time:'13:30', title:'抵達中部國際機場 (NGO) ＆ 領取實體 manaca', geoKey:'ngo', desc:'入關後依電車指標直行交通廣場，購票搭名鐵 μ-SKY 最快 28 分進名古屋（¥980+特別車票¥450），並購買實體 manaca 交通卡。', highlights:['完成 Visit Japan Web 電子通關 QR 掃描','領取／購買實體 manaca（台灣版三星無 FeliCa 晶片，務必用實體卡）'] },
-        { spotId:'d1_hotel', time:'15:30', title:'入住 Nikko Style Nagoya（連住 3 晚｜總價 TWD 18,899）＆ JR 人工櫃檯劃位', geoKey:'nikko_style', desc:'前往名站與國際中心站之間的精品設計飯店 Nikko Style Nagoya 辦理 Check-in，並至 JR 名古屋站全線人工窗口購買「飛驒地區自由乘車券 ¥12,370」劃妥 2/24 去程左側 A 席。', highlights:['Nikko Style Nagoya 已完成預訂（2/20–2/23 共 3 晚，總價 TWD 18,899）','去程飛驒號優先劃「行進方向左側 A 席」看飛驒川溪谷'] },
-        { spotId:'d1_yabaton', time:'18:30', title:'晚餐：矢場とん 名古屋站エスカ店（味噌豬排）', geoKey:'meitetsu_nagoya', desc:'地下街直達，首夜先嚐濃郁八丁味噌鐵板豬排，搭配名古屋生啤。', highlights:['現場加淋特製赤味噌醬汁風味最道地','飯後順逛柳橋中央市場周邊或便利商店補水與暖暖包'] }
+        { spotId:'d1_ngo', time:'18:30', title:'星宇航空 JX838 商務艙抵達 NGO T1（14:55 TPE T1 起飛）＆ 領取實體 manaca', geoKey:'ngo', desc:'享星宇商務艙優先下機與優先提領行李，快速通關後依電車指標直行交通廣場，搭名鐵 μ-SKY 最快 28 分進名古屋（¥980+特別車票¥450），並購買實體 manaca 交通卡。', highlights:['星宇 JX838 商務艙優先行李＋Visit Japan Web 電子通關，大幅縮短入境時間','領取／購買實體 manaca（台灣版三星無 FeliCa 晶片，務必用實體卡）'] },
+        { spotId:'d1_hotel', time:'19:45', title:'JR 人工櫃檯劃位飛驒套票 → 入住 Nikko Style Nagoya（3 晚｜TWD 18,899）', geoKey:'nikko_style', desc:'抵名站先至 JR 名古屋站全線人工窗口購買「飛驒地區自由乘車券 ¥12,370」劃妥 2/24 去程左側 A 席（注意窗口營業至 20:00 左右，若來不及可明早再劃），隨後入住 Nikko Style Nagoya。', highlights:['Nikko Style Nagoya 已完成預訂（2/20–2/23 共 3 晚，總價 TWD 18,899）','去程飛驒號優先劃「行進方向左側 A 席」看飛驒川溪谷'] },
+        { spotId:'d1_yabaton', time:'20:30', title:'晚餐：矢場とん 名古屋站エスカ店（味噌豬排｜營業至 22:00）', geoKey:'meitetsu_nagoya', desc:'地下街直達，首夜先嚐濃郁八丁味噌鐵板豬排，搭配名古屋生啤。', highlights:['現場加淋特製赤味噌醬汁風味最道地','飯後順逛柳橋中央市場周邊或便利商店補水與暖暖包'] }
       ]
     },
     {
@@ -1483,12 +1500,11 @@ window.TRIP_DATA = {
       ]
     },
     {
-      day:9, date:'2027-02-28', wd:'日', title:'金山站直搭名鐵赴機場 → 常滑招財貓 / T1 4F 美食伴手禮・T2 波音 787 → 返台',
+      day:9, date:'2027-02-28', wd:'日', title:'金山站直搭名鐵赴機場 → 常滑招財貓 / T1 4F 伴手禮 → 星宇 JX839 商務艙 19:40 返台',
       stations:['金山站','常滑站','中部國際機場站'],
       events:[
-        { spotId:'d9_tokoname', time:'09:30', title:'名古屋金山酒店退房 → 名鐵常滑線順遊「常滑陶瓷散步道」（選配）', geoKey:'tokoname', desc:'從金山站搭名鐵常滑線（比從名站更近省車資！）約 30 分到常滑看 3.8m 巨大招財貓「とこにゃん」與土管坂（週日全開！）；或直接進機場悠閒享用美食與伴手禮。', highlights:['提醒：散步道石板窄坡不適合拖大行李，務必先寄站內或直接進機場'] },
-        { spotId:'d9_ngo_shop', time:'11:30', title:'中部機場 T1 4F 藍天城美食＆伴手禮（蝦仙貝之里・雞三和・退稅確認）', geoKey:'ngo', desc:'先衝 4F 提燈橫丁買「蝦仙貝之里綜合包」、吃雞三和親子丼與宮きしめん寬麵；若適用 2026/11 新制退稅，託運前務必帶完整免稅商品至海關端末刷護照核驗！', highlights:['出境安檢後左邊伴手禮店可補買機場限定蝦餅、白色戀人、薯條三兄弟、奶油起司脆餅','Lawson 可買最後一瓶明治奶茶'] },
-        { spotId:'d9_fod', time:'13:30', title:'T2「FLIGHT OF DREAMS」波音 787 原型機巡禮 → 返台航班', geoKey:'fod', desc:'步行約 10 分前往 T2 旁免費參觀 35% 零件為名古屋製造的 Boeing 787 一號機，再返航廈登機返台。', highlights:['Flight Park 10:00–17:00 免費入場，可在 Seattle Terrace 喝咖啡看飛機'] }
+        { spotId:'d9_tokoname', time:'10:00', title:'名古屋金山酒店退房 → 名鐵常滑線順遊「常滑陶瓷散步道」（選配）', geoKey:'tokoname', desc:'從金山站搭名鐵常滑線（比從名站更近省車資！）約 30 分到常滑看 3.8m 巨大招財貓「とこにゃん」與土管坂（週日全開！）；或直接進機場悠閒享用美食與伴手禮。', highlights:['回程班機 JX839 為 19:40 起飛，白天時間非常充裕不趕車','散步道石板窄坡不適合拖大行李，務必先寄站內或直接進機場'] },
+        { spotId:'d9_ngo_shop', time:'13:00', title:'中部機場 T1 4F 藍天城＆ T2 FLIGHT OF DREAMS（蝦仙貝之里・波音 787・貴賓室）', geoKey:'fod', desc:'先逛 T2 FLIGHT OF DREAMS 看波音 787 原型機與 LUXURY FLIGHT，再回 T1 4F 提燈橫丁買「蝦仙貝之里綜合包」、SORA MONO 雜貨並吃名古屋美食。16:45 辦託運前海關退稅與星宇 JX839 商務艙報到，17:30 進管制區貴賓室與 Centrair Duty Free 採買！', highlights:['星宇 JX839：19:40 NGO T1 起飛 → 22:15 抵達 TPE T1（商務艙）','若有辦理 2026/11 新制退稅，託運前務必先至海關端末刷護照核驗'] }
       ]
     }
   ],
@@ -1537,9 +1553,9 @@ window.TRIP_DATA = {
 
   NGO_SHOPPING: [
     { name:'えびせんべいの里（蝦仙貝之里）', loc:'T1 4F 提燈橫丁巷底（熱田神宮站旁亦有分店）', item:'綜合蝦餅包（哇沙米、章魚、梅子）、機場限定口味', tip:'一定要買大包多口味綜合包，回國分送親友或自己嗑光都不夠！可在託運前塞進行李箱省空間。' },
-    { name:'T1 出境後免稅伴手禮街（左翼）', loc:'國際線過海關安檢後左側', item:'名古屋機場限定蝦味仙貝、白色戀人、薯條三兄弟、北海道起司蛋糕、奶油起司脆餅', tip:'手提免稅包裝勿拆封；注意 2026/11 新制退稅需在託運前先完成海關確認！' },
+    { name:'T1 出境後免稅伴手禮街 ＆ 星宇商務艙貴賓室', loc:'國際線過海關安檢後管制區', item:'名古屋機場限定蝦味仙貝、白色戀人、薯條三兄弟、北海道起司蛋糕、獺祭清酒', tip:'JX839 19:40 起飛時間充裕！託運前先過海關退稅端末，進管制區後先逛免稅店再到貴賓室休息候機。' },
     { name:'藍天城（Sky Town）百年老店美食區', loc:'T1 4F 手扶梯上樓右側提燈橫丁', item:'雞三和（名古屋在地雞親子丼）、宮きしめん（百年寬扁麵）、天むす炸蝦飯糰、大福水果麻糬', tip:'邊吃道地名古屋最後一餐，穿過美食街還能走到戶外展望台看飛機起降＋風之湯泡湯。' },
-    { name:'T2 FLIGHT OF DREAMS ＆ 航廈超商', loc:'T2 步行約 10 分 / 航廈內 Lawson', item:'波音 787 原型機（免費參觀）、Luxury Flight 咖啡紀念品、Lawson 明治奶茶', tip:'波音 787 約三分之一零件於名古屋製造，Flight Park 10:00–17:00 免費看，超適合留 1 小時散步。' }
+    { name:'T2 FLIGHT OF DREAMS ＆ 航廈超商', loc:'T2 步行約 10 分 / 航廈內 Lawson', item:'波音 787 原型機（免費參觀）、Luxury Flight 咖啡紀念品、Lawson 明治奶茶', tip:'波音 787 約三分之一零件於名古屋製造，Flight Park 10:00–17:00 免費看，晚班機前超適合留 1 小時散步。' }
   ],
 
   FOOD_COMPARES: [
@@ -1601,7 +1617,7 @@ window.TRIP_DATA = {
   ],
 
   BUDGET_DEFAULTS: [
-    { id:'b_flight', cat:'預付機票', name:'台北 ⇄ 名古屋來回機票（含23kg託運）', jpy:58600, prepaid:true },
+    { id:'b_flight', cat:'預付機票', name:'星宇航空 商務艙來回機票（JX838 / JX839｜已付款 TWD 44,247）', jpy:205800, prepaid:true },
     { id:'b_h_nikko', cat:'住宿費用', name:'Nikko Style Nagoya 3 晚（2/20–2/23 已訂 TWD 18,899）', jpy:87902, prepaid:true },
     { id:'b_h_tower', cat:'住宿費用', name:'THE TOWER HOTEL NAGOYA 1 晚（2/23–2/24 已訂 ¥71,091）', jpy:71091, prepaid:false },
     { id:'b_h_taka', cat:'住宿費用', name:'Hotel and Spa Gift TAKAYAMA 2 晚（2/24–2/26 已訂 ¥19,685）', jpy:19685, prepaid:false },
@@ -1691,7 +1707,7 @@ window.TRIP_DATA = {
 
   CHECKLIST_GROUPS: [
     { title:'📄 證件・金融＆通訊（11 項）', items:[
-      '護照正本（效期須 6 個月以上）','Visit Japan Web 截圖＋手機桌面捷徑','機票電子行程單＋4 間實訂飯店確認信（已存本機訂位盒）',
+      '護照正本（效期須 6 個月以上）','Visit Japan Web 截圖＋手機桌面捷徑','星宇航空商務艙電子機票（JX838 2/20 14:55 TPE T1 → 18:30 NGO T1｜JX839 2/28 19:40 NGO T1 → 22:15 TPE T1｜已付 TWD 44,247）',
       '實體信用卡 × 2 張（記好掛失電話於分頁 11）','日圓現金 ¥35,000（含大量千圓鈔與百圓硬幣）','實體 manaca 交通卡',
       '台灣電支 App（全支付 / 街口 / 玉山已開通海外 PayPay）','9 日高速 eSIM（抵達前先掃描設定）','透明夾鏈袋（專門收納 2026/11 新制退稅單據）',
       '原子筆 1 支（寫備用入境卡與明信片）','本手冊離線書籤／加入手機主畫面'
@@ -1713,7 +1729,7 @@ window.TRIP_DATA = {
   ],
 
   BOOKING_DEFAULTS: [
-    { id:'bk1', title:'去程 / 回程航班（NGO）', code:'BR / CI / JX（待填訂位代號）', note:'提醒：預留 3.5 小時逛機場 4F 美食伴手禮並辦海關退稅', status:'待確認' },
+    { id:'bk1', title:'星宇航空 商務艙來回機票（JX838 / JX839｜TWD 44,247 已付款）', code:'去 JX838 2/20 TPE T1 14:55→NGO T1 18:30｜回 JX839 2/28 NGO T1 19:40→TPE T1 22:15', note:'星宇航空商務艙（已付款 TWD 44,247），享優先報到行李與貴賓室禮遇', status:'已付款' },
     { id:'bk2', title:'Nikko Style Nagoya（3 晚｜TWD 18,899）', code:'2027/02/20 – 02/23（已預訂｜總價 TWD 18,899）', note:'名站／國際中心站旁，步行 3 分即達 KAKO 花車本店', status:'已預訂' },
     { id:'bk3', title:'THE TOWER HOTEL NAGOYA（1 晚｜¥71,091）', code:'2027/02/23 – 02/24（已預訂｜總價 ¥71,091）', note:'入口位鐵塔南側，大行李鎖名站寄物櫃帶過夜包入住', status:'已預訂' },
     { id:'bk4', title:'Hotel and Spa Gift TAKAYAMA（2 晚｜¥19,685）', code:'2027/02/24 – 02/26（已預訂｜總價 ¥19,685）', note:'距高山站步行 5 分，含 2/24 🎂生日夜＋頂樓露天溫泉', status:'已預訂' },
@@ -1928,7 +1944,6 @@ function buildZipBlob(files) {
   return new Blob([...localParts, ...centralParts, eocd], { type: 'application/zip' });
 }
 
-/* -------------------- 3. 實訂 4 段住宿甘特圖預設資料（含實際成交總價） -------------------- */
 const DEFAULT_HOTEL_STAYS = [
   { id:'st_nikko', name:'Nikko Style Nagoya', start:1, end:3, rate:29301, exactTotalJpy:87902, origLabel:'TWD 18,899', geoKey:'nikko_style', color:'c-nagoya', url:'https://nagoya.nikkostyle.jp/', note:'2/20–2/23 連住 3 晚（已預訂｜實訂總價 TWD 18,899），步行 3 分達 KAKO 花車本店，2/23 上午退房將大行李鎖進名站大型寄物櫃。' },
   { id:'st_tw', name:'THE TOWER HOTEL NAGOYA', start:4, end:4, rate:71091, exactTotalJpy:71091, origLabel:'¥71,091', geoKey:'sakae_tower', color:'c-tower', url:'https://thetowerhotel.jp/', note:'2/23–2/24 入住 1 晚（已預訂｜實訂總價 ¥71,091），入口位於鐵塔南側，帶輕便過夜包入住登錄文化財鐵塔。' },
@@ -1970,7 +1985,6 @@ let jpCat = '全部';
 let calcTaxRate = 0.10;
 let calcAmount = 5500;
 
-/* -------------------- 4. 工具函式 -------------------- */
 function getJstNow() {
   const now = new Date();
   const utc = now.getTime() + now.getTimezoneOffset() * 60000;
@@ -2035,7 +2049,6 @@ function getStaySubtotalJpy(st) {
   return (st.end - st.start + 1) * (Number(st.rate) || 0);
 }
 
-/* -------------------- 5. 雙面板 SVG 地圖引擎（規劃版 + V8.8 實際足跡動態投影版） -------------------- */
 function buildTripMapSvg(prefix) {
   const pts = [
     { d:1, x:240, y:365, cx:595, cy:240, lbl:'D1 Nikko' },
@@ -2217,7 +2230,6 @@ function buildFootprintMapSvg(records, prefix) {
   </svg>`;
 }
 
-/* -------------------- 6. 各大模組渲染函式 -------------------- */
 function updateHeroKpis() {
   const checkedCount = Object.values(STATE.checkins).filter(Boolean).length;
   const fpCount = STATE.footprints.length;
@@ -2303,7 +2315,7 @@ function renderItinerary() {
       const stay = d.day <= 8 ? getStayForNight(d.day) : null;
       const stayBadge = d.day <= 8
         ? (stay ? `<span class="tag">🏨 今晚宿：${esc(stay.name)}${stay.start === d.day ? '（入住）' : ''}</span>` : `<span class="tag tag-red">⚠️ Night ${d.day} 尚未排宿</span>`)
-        : `<span class="tag tag-green">✈️ 返台日（無過夜）</span>`;
+        : `<span class="tag tag-green">✈️ 19:40 星宇 JX839 商務艙返台</span>`;
       cards += `<div class="card">
         <div class="topbar-group" style="justify-content:space-between">
           <span class="tag ${d.day===5?'tag-red':''}">Day ${d.day}｜${d.date} (${d.wd})</span>
@@ -2349,7 +2361,7 @@ function renderItinerary() {
     </div>`;
   } else {
     stayLinkBanner = `<div style="margin-top:var(--space-sm);padding:8px 10px;border-radius:var(--rounded);background:var(--surface-container);border:var(--hairline);font-size:0.84rem">
-      <strong>✈️ Day 9 回國退房連動：</strong>${prevStay ? `上午從「<strong>${esc(prevStay.name)}</strong>」退房前往中部國際機場（NGO）。` : '返台日無過夜住宿。'}
+      <strong>✈️ Day 9 回國退房連動：</strong>${prevStay ? `上午從「<strong>${esc(prevStay.name)}</strong>」退房前往中部國際機場 T1（搭乘 19:40 星宇航空 JX839 商務艙返抵 TPE T1 22:15）。` : '返台日無過夜住宿。'}
     </div>`;
   }
 
@@ -3162,19 +3174,22 @@ function renderToolkit() {
   }
   const bg = document.getElementById('bookings-grid');
   if (bg) {
-    bg.innerHTML = STATE.bookings.map(b => `<div class="card">
-      <div class="topbar-group" style="justify-content:space-between">
-        <span class="tag ${b.status==='已預訂'?'tag-green':''}" id="bk-st-${esc(b.id)}">${esc(b.status)}</span>
-        <button type="button" class="btn btn-sm btn-red" data-action="bk-del" data-id="${esc(b.id)}">刪除</button>
-      </div>
-      <div class="field" style="margin-top:6px"><label>項目名稱</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="title" value="${esc(b.title)}"></div>
-      <div class="field" style="margin-top:6px"><label>訂位代號 / 備註時間</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="code" value="${esc(b.code)}"></div>
-      <div class="field" style="margin-top:6px"><label>備忘</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="note" value="${esc(b.note)}"></div>
-      <div class="topbar-group" style="margin-top:var(--space-xs)">
-        <button type="button" class="btn btn-sm btn-sec" data-action="bk-cycle-status" data-id="${esc(b.id)}">🔄 切換狀態</button>
-        <button type="button" class="btn btn-sm btn-sec" data-action="copy-text" data-text="${esc(b.code)}">📋 複製代號</button>
-      </div>
-    </div>`).join('');
+    bg.innerHTML = STATE.bookings.map(b => {
+      const isPositive = b.status === '已預訂' || b.status === '已付款';
+      return `<div class="card">
+        <div class="topbar-group" style="justify-content:space-between">
+          <span class="tag ${isPositive?'tag-green':''}" id="bk-st-${esc(b.id)}">${esc(b.status)}</span>
+          <button type="button" class="btn btn-sm btn-red" data-action="bk-del" data-id="${esc(b.id)}">刪除</button>
+        </div>
+        <div class="field" style="margin-top:6px"><label>項目名稱</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="title" value="${esc(b.title)}"></div>
+        <div class="field" style="margin-top:6px"><label>訂位代號 / 備註時間</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="code" value="${esc(b.code)}"></div>
+        <div class="field" style="margin-top:6px"><label>備忘</label><input type="text" class="bk-input" data-id="${esc(b.id)}" data-field="note" value="${esc(b.note)}"></div>
+        <div class="topbar-group" style="margin-top:var(--space-xs)">
+          <button type="button" class="btn btn-sm btn-sec" data-action="bk-cycle-status" data-id="${esc(b.id)}">🔄 切換狀態</button>
+          <button type="button" class="btn btn-sm btn-sec" data-action="copy-text" data-text="${esc(b.code)}">📋 複製代號</button>
+        </div>
+      </div>`;
+    }).join('');
   }
   const so = document.getElementById('sos-official-grid');
   if (so) {
@@ -3194,7 +3209,6 @@ function renderToolkit() {
   }
 }
 
-/* -------------------- 7. 互動視窗與搜尋 -------------------- */
 function renderCalcModal() {
   const inp = document.getElementById('calc-jpy-input');
   if (inp && document.activeElement !== inp) inp.value = calcAmount;
@@ -3278,7 +3292,7 @@ function openModal(id) {
   m.classList.add('open');
   if (id === 'calcModal') renderCalcModal();
   if (id === 'searchModal') {
-    const hTags = ['Nikko', '金山酒店', '新穗高', '味藏天国', '蝦仙貝', '三輪神社'];
+    const hTags = ['JX838', 'JX839', 'Nikko', '金山酒店', '新穗高', '味藏天国'];
     const ht = document.getElementById('search-hot-tags');
     if (ht) ht.innerHTML = hTags.map(t => `<button type="button" class="pill" data-action="search-hot" data-q="${t}">${t}</button>`).join('');
     const inp = document.getElementById('global-search-input');
@@ -3324,7 +3338,6 @@ function printAllDays() {
   window.print();
 }
 
-/* -------------------- 8.5 旅途回憶典藏網頁產生器（一鍵匯出精美獨立紀念網頁） -------------------- */
 let lastKeepsakeHtml = '';
 let lastKeepsakeFilename = '2027名古屋飛驒冬旅回憶錄.html';
 
@@ -3393,7 +3406,7 @@ function exportKeepsakeHtml() {
       ${r.note ? `<p class="note-quote">「${esc(r.note)}」</p>` : ''}
       ${photoGrid}
     </article>`;
-  }).join('') : `<div class="empty-box">旅途中尚未寫入實際足跡紀錄（以下為您完整保留 8 晚實訂住宿與花費決算紀錄）。</div>`;
+  }).join('') : `<div class="empty-box">旅途中尚未寫入實際足跡紀錄（以下為您完整保留星宇 JX838 / JX839 商務艙航班、8 晚實訂住宿與花費決算紀錄）。</div>`;
 
   const hotelCardsHtml = STATE.hotelStays.map(h => {
     const nights = h.end - h.start + 1;
@@ -3418,7 +3431,7 @@ function exportKeepsakeHtml() {
       <td class="num">¥${Number(it.jpy).toLocaleString()}</td>
       <td class="num">NT$${Math.round(Number(it.jpy) * fx).toLocaleString()}</td>
     </tr>
-  `).join('') : `<tr><td colspan="7" style="text-align:center;color:#5c544d;padding:16px">尚無逐筆實際記帳明細（可參考下方全趟預算決算基準 ¥${budgetTotalJpy.toLocaleString()}）</td></tr>`;
+  `).join('') : `<tr><td colspan="7" style="text-align:center;color:#5c544d;padding:16px">尚無逐筆實際記帳明細（全趟預算決算基準 ¥${budgetTotalJpy.toLocaleString()}）</td></tr>`;
 
   const keepsakeDoc = `<!DOCTYPE html>
 <html lang="zh-Hant-TW">
@@ -3512,9 +3525,9 @@ function exportKeepsakeHtml() {
   <header class="hero">
     <div class="wrap hero-flex">
       <div>
-        <div class="kicker">2027 WINTER SOLO TRAVEL KEEPSAKE · NAGOYA &amp; HIDA TAKAYAMA</div>
+        <div class="kicker">2027 WINTER SOLO TRAVEL KEEPSAKE · STARLUX JX838 / JX839 BUSINESS CLASS · NAGOYA &amp; HIDA TAKAYAMA</div>
         <h1>2027 名古屋・飛驒高山 9 天 8 夜冬季獨旅回憶錄</h1>
-        <p class="subtitle">2027/02/20 (六) – 2027/02/28 (日)｜典藏轉存時間：${esc(formatJstIso(getJstNow()).replace('T', ' '))} (JST)</p>
+        <p class="subtitle">去程 JX838 (2/20 14:55 TPE T1 → 18:30 NGO T1) · 回程 JX839 (2/28 19:40 NGO T1 → 22:15 TPE T1)｜典藏轉存：${esc(formatJstIso(getJstNow()).replace('T', ' '))} (JST)</p>
         <button type="button" class="print-btn" onclick="window.print()">🖨️ 列印 / 存成精裝 PDF 紀念冊</button>
       </div>
       <div class="hanko">旅途典藏<br>和風回憶錄</div>
@@ -3534,14 +3547,14 @@ function exportKeepsakeHtml() {
         <div class="kpi-sub">約 NT$${Math.round(totalSpentJpy * fx).toLocaleString()}（共 ${STATE.ledgerData.items.length} 筆）</div>
       </div>
       <div class="kpi">
-        <div class="kpi-lbl">現金 vs. 刷卡／電支</div>
-        <div class="kpi-num">¥${cashSpentJpy.toLocaleString()} 現金</div>
-        <div class="kpi-sub">刷卡／IC／PayPay：¥${cardSpentJpy.toLocaleString()}</div>
+        <div class="kpi-lbl">星宇商務艙＋8 晚住宿</div>
+        <div class="kpi-num">TWD 44,247 + ¥217,878</div>
+        <div class="kpi-sub">現金支出 ¥${cashSpentJpy.toLocaleString()} · 刷卡/電支 ¥${cardSpentJpy.toLocaleString()}</div>
       </div>
       <div class="kpi">
-        <div class="kpi-lbl">8 晚實訂住宿總計</div>
-        <div class="kpi-num">¥${hotelTotalJpy.toLocaleString()}</div>
-        <div class="kpi-sub">全趟預算決算基準 ¥${budgetTotalJpy.toLocaleString()}</div>
+        <div class="kpi-lbl">全趟預算決算基準</div>
+        <div class="kpi-num">¥${budgetTotalJpy.toLocaleString()}</div>
+        <div class="kpi-sub">折合台幣約 NT$${Math.round(budgetTotalJpy * fx).toLocaleString()}</div>
       </div>
     </section>
 
@@ -3586,7 +3599,6 @@ function exportKeepsakeHtml() {
   showToast('🎴 已開啟回憶錄預覽並嘗試下載（沙盒環境可點「複製完整 HTML 碼」保存）');
 }
 
-/* -------------------- 8. 統一事件委派 -------------------- */
 document.addEventListener('click', (e) => safeRun(() => {
   if (e.target && e.target.classList && e.target.classList.contains('modal-backdrop')) {
     e.target.classList.remove('open');
@@ -3845,8 +3857,8 @@ document.addEventListener('click', (e) => safeRun(() => {
     showToast(`已補齊匯入 ${added} 筆打卡足跡`);
   } else if (act === 'fp-load-demo') {
     STATE.footprints = [
-      { id:'fp_dm1', day:1, ts:'2027-02-20T13:45', name:'中部國際機場 (NGO)', category:'交通樞紐', lat:34.85842, lng:136.81242, source:'preset', spotId:null, note:'領實體 manaca 搭 μ-SKY' },
-      { id:'fp_dm2', day:1, ts:'2027-02-20T15:30', name:'Nikko Style Nagoya', category:'住宿', lat:35.16842, lng:136.89015, source:'preset', spotId:null, note:'連住 3 晚，步行 3 分到 KAKO 花車本店' },
+      { id:'fp_dm1', day:1, ts:'2027-02-20T18:30', name:'中部國際機場 T1 (星宇 JX838 商務艙抵達)', category:'交通樞紐', lat:34.85842, lng:136.81242, source:'preset', spotId:null, note:'14:55 TPE T1 起飛，優先提領行李搭 μ-SKY' },
+      { id:'fp_dm2', day:1, ts:'2027-02-20T19:45', name:'Nikko Style Nagoya', category:'住宿', lat:35.16842, lng:136.89015, source:'preset', spotId:null, note:'連住 3 晚，步行 3 分到 KAKO 花車本店' },
       { id:'fp_dm3', day:4, ts:'2027-02-23T15:10', name:'THE TOWER HOTEL NAGOYA', category:'住宿', lat:35.17228, lng:136.90833, source:'preset', spotId:null, note:'大行李鎖名站寄物櫃，輕裝入住鐵塔飯店' },
       { id:'fp_dm4', day:5, ts:'2027-02-24T14:20', name:'Hotel and Spa Gift TAKAYAMA', category:'住宿', lat:36.14084, lng:137.25128, source:'preset', spotId:null, note:'🎂 生日夜連住 2 晚＋頂樓天然露天溫泉' },
       { id:'fp_dm5', day:6, ts:'2027-02-25T10:15', name:'西穗高口展望台 (2,156m)', category:'景點', lat:36.28450, lng:137.58920, source:'preset', spotId:null, note:'雙層纜車雪之迴廊絕景！' },
@@ -3855,7 +3867,7 @@ document.addEventListener('click', (e) => safeRun(() => {
     STATE.fpFilterDay = 0;
     LS.set('ng2027_footprints', STATE.footprints);
     renderFootprints(); updateHeroKpis();
-    showToast('已載入 6 站實訂住宿與景點示範足跡！');
+    showToast('已載入 6 站星宇 JX838 商務艙＆實訂住宿示範足跡！');
   } else if (act === 'fp-export-csv') {
     const rows = ['\uFEFF序號,天數,到訪時間,分類,景點名稱,緯度,經度,來源,備註'];
     getFilteredFootprints().forEach((r, i) => rows.push(`${i+1},D${r.day},${r.ts},${r.category},"${(r.name||'').replace(/"/g,'""')}",${r.lat||''},${r.lng||''},${r.source},"${(r.note||'').replace(/"/g,'""')}"`));
@@ -3990,13 +4002,13 @@ document.addEventListener('click', (e) => safeRun(() => {
   } else if (act === 'bk-cycle-status') {
     const b = STATE.bookings.find(x => x.id === actEl.dataset.id);
     if (b) {
-      const seq = ['待確認', '已預訂', '現場購票', '已完成'];
+      const seq = ['待確認', '已預訂', '已付款', '現場購票', '已完成'];
       b.status = seq[(seq.indexOf(b.status) + 1) % seq.length];
       LS.set('ng2027_bookings', STATE.bookings);
       const tagEl = document.getElementById('bk-st-' + b.id);
       if (tagEl) {
         tagEl.textContent = b.status;
-        tagEl.classList.toggle('tag-green', b.status === '已預訂');
+        tagEl.classList.toggle('tag-green', b.status === '已預訂' || b.status === '已付款');
       }
     }
   } else if (act === 'export-backup') {
@@ -4243,7 +4255,6 @@ function reloadStateFromStorage() {
   STATE.heroKpiOpen = Boolean(LS.get('ng2027_hero_kpi_open', false));
 }
 
-/* 雲端同步快照收集與套用介面 */
 window.__ngCollectCloudSnapshot = function () {
   const items = {};
   BACKUP_KEYS.forEach(k => {
@@ -4329,6 +4340,3 @@ init();
 </script>
 </body>
 </html>
-```
-
-已經將 `nagoya_v88_charter.html` 中被截斷的 `exportKeepsakeHtml()`、統一事件監聽器、雲端同步快照函式以及 `init()` 啟動程序完整補齊並移除所有省略佔位標記。現在點擊右側 **Preview** 即可正常渲染全部 11 個分頁與回憶錄預覽功能！
